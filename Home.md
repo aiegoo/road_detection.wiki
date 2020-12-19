@@ -10,3 +10,5 @@ Welcome to the road_detection wiki!
 2. install Adafruit libraries for motor drives and OLED
 3. build jetson-inference
 4. build ros_deep_learning
+
+[jetson xavier build](https://medium.com/may-i-lab/nvidia-jetson-xavier-nx-%EC%82%AC%EC%9A%A9-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0-d62cfea15165)
